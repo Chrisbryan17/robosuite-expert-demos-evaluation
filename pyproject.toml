@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robosuite-expert-demos"
+version = "0.1.0"
+description = "Verified scripted expert demonstration generation for robosuite Lift"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24,<3",
+  "h5py>=3.8,<4",
+  "tqdm>=4.65,<5",
+]
+
+[project.optional-dependencies]
+robosuite = [
+  "robosuite==1.5.2",
+  "mujoco>=3.3.0,<3.10",
+]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+expert-demos-generate = "expert_demos.cli:generate_main"
+expert-demos-validate = "expert_demos.cli:validate_main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]

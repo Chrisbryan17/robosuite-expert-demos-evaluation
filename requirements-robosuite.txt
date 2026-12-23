@@ -1,0 +1,6 @@
+# robosuite 1.5.2 explicitly requires MuJoCo below 3.10.
+robosuite==1.5.2
+mujoco>=3.3.0,<3.10
+numpy>=1.24,<3
+h5py>=3.8,<4
+tqdm>=4.65,<5

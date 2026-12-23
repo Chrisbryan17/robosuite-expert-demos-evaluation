@@ -1,0 +1,138 @@
+{
+  "ref": "af67e5634ec7c24c1745927de074726af7145cbc",
+  "source_archive_sha256": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+  "source_parts_git_blobs": [
+    "732004c18eab6d15e0c2f69faaa7a61085e98437",
+    "8577e70ff3a962d7def94f25aca3ec2c55c50c98",
+    "5e95b176046dae82d7f5b1ef2eabe192091b8aa9",
+    "c7ce423d21f2d4ce0aa73086673a90dc39b8d045"
+  ],
+  "files": {
+    "pyproject.toml": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/pyproject.toml",
+      "file_sha256": "786fe9b1212b6bd782af3e28ed0633c0729dd4631ec59bfcd7e873710827086d",
+      "file_git_blob": "3b23f29fdfb70b29713b41f2289e8aee0d67839b"
+    },
+    "requirements-robosuite.txt": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/requirements-robosuite.txt",
+      "file_sha256": "aef6750d49ebcd6b66ec8bcd452192470bf2b0dc085504cc87d17e05999fce57",
+      "file_git_blob": "8917d60a2fda82d981c7ffd4c0c454d13d9e7132"
+    },
+    "scripts/fake_stress.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/scripts/fake_stress.py",
+      "file_sha256": "47b8189224ef53ba63902d70108d4394e29fac019d51cc8b8ad231bd7ecbb91b",
+      "file_git_blob": "e50a22375dce0c2c180e18c7321eb729a796adca"
+    },
+    "scripts/integration_probe.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/scripts/integration_probe.py",
+      "file_sha256": "991b9df96d77fc4eb7dee61124859ee9d592a5c873c1a01111951b0eab720866",
+      "file_git_blob": "3f3152fb5b9402b6894a1d79e88679a35da1d2ad"
+    },
+    "src/expert_demos/__init__.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/src/expert_demos/__init__.py",
+      "file_sha256": "c84082be87eaca8dc8ebf8cbe96d1de2d3145d3915ffe521343996d1ce3dedda",
+      "file_git_blob": "31381ee299fe23ad12d1285c59a2a696c005c551"
+    },
+    "src/expert_demos/cli.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/src/expert_demos/cli.py",
+      "file_sha256": "6d87788f102b9534bfa482d66c474264e791c6429468cfc9911dc243be3e737b",
+      "file_git_blob": "c175472932705ffae8de72c5e725404fb7bd1cf3"
+    },
+    "src/expert_demos/dataset.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/src/expert_demos/dataset.py",
+      "file_sha256": "fc897befbcec417a3791c61fa422f08a948cbc7defb5c820d932cf80233f9a91",
+      "file_git_blob": "695ae125b3c496d985051cc26bed05b312ec32ed"
+    },
+    "src/expert_demos/fsm.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/src/expert_demos/fsm.py",
+      "file_sha256": "0dedfa9a42b04ac77cb11b471ff5183c2b6eff7f377e786654a074dfbd5f6ca1",
+      "file_git_blob": "e4216997264c0278ac60eb6a6d64afc45a99b6fc"
+    },
+    "src/expert_demos/generate.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/src/expert_demos/generate.py",
+      "file_sha256": "92c72185e242ffa753279a5f24ba2884a29e29aad326d0bd141ec9f931e7357c",
+      "file_git_blob": "890573536b1256794a10675666d5f59330ae5f8a"
+    },
+    "src/expert_demos/planner.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/src/expert_demos/planner.py",
+      "file_sha256": "9db1d282e9c6551c3014c8c56f1287bf716c30da54e68300ed2cb507cb4c683c",
+      "file_git_blob": "396dcd66e6336907ca03606db9b40478af5c371a"
+    },
+    "src/expert_demos/protocols.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/src/expert_demos/protocols.py",
+      "file_sha256": "7dd62d675dbdcf2763c9213249d42040562dc6892ffef523bb3f124acad562d5",
+      "file_git_blob": "13243e000e8a0dbcd9ba075a10be4be66b4aa161"
+    },
+    "src/expert_demos/replay.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/src/expert_demos/replay.py",
+      "file_sha256": "c61a478481079bd98dac4d4d7bf4387c57b32fb71c2a2941e6204bd716e0d380",
+      "file_git_blob": "af48d6b099a84edcdacd5477b4c692f91c3ea17d"
+    },
+    "src/expert_demos/robosuite_adapter.py": {
+      "git_blob": "0b0b912f247cce4af674a2b31b9b526d20521497",
+      "path": "robosuite_probe_payload/patches/robosuite_adapter.py",
+      "file_sha256": "7361a531d3039414e1506f93b2cbf1d30229b638be76ed7ee8c8be0e6b2abf25",
+      "file_git_blob": "0b0b912f247cce4af674a2b31b9b526d20521497"
+    },
+    "src/expert_demos/testing.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/src/expert_demos/testing.py",
+      "file_sha256": "cd12298774ad6fbb97ae013f5f719759fdb4f270e693fb138dd29a0cd7be8642",
+      "file_git_blob": "30ee1eba7a07bafe783b574378fda6fe0ea7aeb6"
+    },
+    "tests/test_adapter.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/tests/test_adapter.py",
+      "file_sha256": "81a2c3f248204f589137c77ceb2bbe69a7b61128e4614d952afb19f1ec92ee9d",
+      "file_git_blob": "4190fc2f6ea8c0c59ef9e714239d9f138137f5cf"
+    },
+    "tests/test_dataset.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/tests/test_dataset.py",
+      "file_sha256": "a95ab2944daaf2d5d1f22b2a41eeb4c749f15b77c4469ec2ef167a71e803e649",
+      "file_git_blob": "8fa645ed1e5a48f2b23deaeab85db936cdd69ffc"
+    },
+    "tests/test_fsm.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/tests/test_fsm.py",
+      "file_sha256": "449ae5e340284cd640cd7ab9903b918bfeb598c650b588673d5e6085ea3c26e3",
+      "file_git_blob": "10b24015d71f8dc00b17bc37ea87e93e3bbc5cb8"
+    },
+    "tests/test_generation.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/tests/test_generation.py",
+      "file_sha256": "1bccbc51d2b6fde46e6142bcb5c8abd875ee7e36fe5fb4c5b13ba79588a88104",
+      "file_git_blob": "fd90b1112290b471af22d4e58988d38c7825d7ac"
+    },
+    "tests/test_planner.py": {
+      "archive": "d44576adcafafba05f6a1c702f3c2510fc31e455cf6b5b30cb0daeab0f938f61",
+      "member": "robosuite-expert-demo-generator/tests/test_planner.py",
+      "file_sha256": "987b6ac09208b974d5ae56bd96bacb4776cc3094a321d927ba73ab341354b738",
+      "file_git_blob": "fe7ad39f83cccaaca03d40fc89ba372f204408cf"
+    },
+    "scripts/scale_probe.py": {
+      "git_blob": "0719a46b0103806769759a1e3f716041846ffcc0",
+      "path": "robosuite_probe_payload/scale_probe.py",
+      "file_sha256": "b6774bcca6bfa32c7b4889bb678b55cbf071f6b3d1253092ba00c63ec8e2df0d",
+      "file_git_blob": "0719a46b0103806769759a1e3f716041846ffcc0"
+    },
+    "scripts/replay_diagnostics.py": {
+      "git_blob": "cf6da53adf61f2a444ef19f4ddf6bc668b07862b",
+      "path": "robosuite_probe_payload/replay_diagnostics.py",
+      "file_sha256": "3befe7ef91241af2f7f08b394d858516055b14947fd63fa9e09b57f7b28d5659",
+      "file_git_blob": "cf6da53adf61f2a444ef19f4ddf6bc668b07862b"
+    }
+  }
+}
